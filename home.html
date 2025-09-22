@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quize Compitition</title>
+
+     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <!-- //icon link -->
+     <link rel="styl    esheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.5.0/font/bootstrap-icons.css" />
+    <link rel="stylesheet" href="./css/style.css">
+</head>
+<body>
+    
+
+    <div class="mainPage d-flex justify-content-center align-items-center">
+        <!-- <h1 class="d-block">Wlcom to general knowledge quiz...! </h1> -->
+        <div class="startFrame p-5 rounded">
+            <h4 class=" text-center"> CSS Basic Quiz Compitition</h4>
+            <p class="text-center">Click the Start Button to Start Quizz....!</p>
+            <a href="#" class="w-100 d-flex justify-content-center text-decoration-none">
+                <button class="rounded pt-1 pb-1 ps-3 pe-3 text-white" id="startbtn"><span> Start Quize</span> </button>
+            </a>
+        </div>
+
+        <div class="quizeFrame p-5 rounded">
+            <div class="col-12 d-flex justify-content-between align-items-center">
+                <div class="col-9">
+                    <h4 class="mainColor">CSS Basic Quiz</h4>
+                </div>
+                <div class="col-3 d-flex justify-content-end">
+                    
+                    <span class="fw-semibold" style="color: #692ebd;">Time :</span>
+                    <p id="timer" class="time ms-3 mb-0"> 10</p>
+                    
+                </div>
+            </div>
+            <hr>
+            <div class="quize-Question mt-3">
+                <h1 id="question">   </h1>
+                <ul class="quizeOption">
+                    <li class="quizeAnswer ps-1 pt-2 pb-2 mb-1 pe-3 rounded d-flex justify-content-between correct">
+                        <p class="mb-0" id="option1"> </p>
+                        <span class="d-none"><img src="./Images/check.png" alt=""></span> 
+                    </li>
+                    <li class="quizeAnswer ps-1 pt-2 pb-2 mb-1 pe-3 rounded d-flex justify-content-between incorrect">
+                        <p class="mb-0" id="option2"> </p>
+                        <!-- <span class="d-none"><img src="./Images/cancel.png" alt=""></span> -->
+                    </li>
+                    <li class="quizeAnswer ps-1 pt-2 pb-2 mb-1 rounded">
+                         <p class="mb-0" id="option3"> </p>
+                    </li>
+                   <li class="quizeAnswer ps-1 pt-2 pb-2 mb-1 rounded">
+                        <p class="mb-0" id="option4"> </p>
+                    </li>  
+                </ul>
+            </div>
+            <div class="quizFooter mt-5">
+                <div class="col-12 d-flex justify-content-between ">
+                    <p class="questionStatus mb-0"><span id="score">  </span> of <b>10 </b> Question</p>
+                    <button class="nextBtn ">Next <img src="./Images/right-arrow.png" alt="" width="20px"></button>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="complitePage p-5 rounded">
+            <div class="col-12 d-flex justify-content-center">
+                <img src="./Images/confetti.png" alt="">
+            </div>
+            <h4 class="text-center mt-2">Your Quiz Completed !</h4>
+            <p class="text-center mt-3">"Bravo to our quiz champions! Your hard work and collaboration truly made the dream work."</p>
+            <div class="col-12 d-flex justify-content-center">
+                <button class="tryAgain">Try Again</button>
+            </div>
+        </div>
+    </div>
+
+
+    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+    <script src="./JavaScript/script.js"></script>
+</body>
+</html>
